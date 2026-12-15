@@ -7,6 +7,7 @@ figure.highlight {
   overflow: hidden;
 }
 figure.highlight table,
+figure.highlight table tr:hover,
 figure.highlight table th,
 figure.highlight table td {
   border: 0;
